@@ -1,0 +1,10 @@
+1|AB-12-MC|Camião de Lixo|Jorge Macuácua|-19.832321815998355|34.84806117358799|Em Serviço
+2|AB-34-MC|Camião de Lixo|Fernando Sitoe|-19.853264027233365|34.82775392450371|Em Serviço
+3|AC-56-MC|Ambulância|Dra. Ilda Chissano|-19.835422552410268|34.85906861323361|Em Serviço
+4|AC-78-MC|Ambulância|Enf. Paulo Nhaca|-19.850260854329434|34.82768740347209|Em Serviço
+5|AD-11-MC|Viatura Policial|Agente Momade|-19.84551732120954|34.8530450889395|Em Serviço
+6|AD-22-MC|Viatura Policial|Agente Cuna|-19.822733610856563|34.83572454872117|Em Serviço
+7|AE-33-MC|Camioneta de Manutenção|Zeca Bila|-19.831204690937227|34.83322834371797|Em Serviço
+8|AE-44-MC|Camioneta de Manutenção|Armando Njale|-19.85983107610453|34.843617495544486|Em Serviço
+9|AF-55-MC|Autocarro Municipal|Alberto Come|-19.85821162155668|34.85519829359439|Em Serviço
+10|AF-66-MC|Autocarro Municipal|Suzana Marrengula|-19.860089103115605|34.843271369089315|Em Serviço

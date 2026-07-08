@@ -1,0 +1,6 @@
+1|Licença Comercial - Mercearia|2500.0|Carlos Ndlovu|Paga|2026-06-12
+2|IPRA - Imposto Predial|1800.0|Bento Machava|Pendente|-
+3|Taxa de Ocupação de Via Pública|950.0|Amélia Cossa|Paga|2026-06-21
+4|Licença de Construção|6200.0|Domingos Tembe|Pendente|-
+5|Taxa de Recolha de Resíduos|350.0|Joana Munguambe|Paga|2026-07-01
+6|Licença Comercial - Loja de Materiais|3100.0|Samuel Guambe|Paga|2026-04-20

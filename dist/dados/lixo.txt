@@ -1,0 +1,7 @@
+1|Munhava|Segunda|07:00|Agendada
+2|Chaimite|Segunda|09:00|Realizada
+3|Macúti|Terça|07:30|Agendada
+4|Ponta Gêa|Quarta|08:00|Realizada
+5|Manga|Quinta|07:00|Atrasada
+6|Esturro|Sexta|08:30|Agendada
+7|Chipangara|Sábado|09:00|Agendada

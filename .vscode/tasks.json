@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Executar SmartCity empacotado",
+      "type": "shell",
+      "command": "${workspaceFolder}\\dist\\SmartCity.bat",
+      "options": {
+        "cwd": "${workspaceFolder}\\dist"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Executar com Maven JavaFX",
+      "type": "shell",
+      "command": "mvn javafx:run",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

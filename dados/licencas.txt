@@ -1,0 +1,6 @@
+1|Comercial|Carlos Ndlovu|Mercearia Ndlovu & Filhos|Aprovada|2026-06-01|2026-06-10
+2|Construção|Bento Machava|Ampliação de residência na Ponta Gêa|Pendente|2026-07-01|-
+3|Evento|Amélia Cossa|Festa comunitária no bairro Macúti|Aprovada|2026-06-20|2026-06-22
+4|Comercial|Fátima Wache|Cabeleireiro Beleza Total|Rejeitada|2026-05-15|-
+5|Construção|Domingos Tembe|Construção de muro de vedação|Pendente|2026-07-05|-
+6|Comercial|Samuel Guambe|Loja de material de construção|Aprovada|2026-04-10|2026-04-18

@@ -1,0 +1,9 @@
+1|Joana Munguambe|100200300|12345678A|840112233|Munhava|joana.munguambe@email.com
+2|Carlos Ndlovu|100200301|12345679B|840112234|Chaimite|carlos.ndlovu@email.com
+3|Amélia Cossa|100200302|12345680C|840112235|Macúti|amelia.cossa@email.com
+4|Bento Machava|100200303|12345681D|840112236|Ponta Gêa|bento.machava@email.com
+5|Fátima Wache|100200304|12345682E|840112237|Manga|fatima.wache@email.com
+6|Domingos Tembe|100200305|12345683F|840112238|Munhava|domingos.tembe@email.com
+7|Lúcia Nhampule|100200306|12345684G|840112239|Esturro|lucia.nhampule@email.com
+8|Samuel Guambe|100200307|12345685H|840112240|Chipangara|samuel.guambe@email.com
+9|Noe Samuel Vilanculos|41125|12665651156Q|+258847220016|Manganhe|noesv85@gmail.com

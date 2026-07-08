@@ -1,0 +1,8 @@
+1|Joana Munguambe|Buraco na estrada|Buraco grande e perigoso bloqueia o trânsito na Rua da Munhava|Resolvida|2026-06-15|Alta|Obras Públicas|
+2|Carlos Ndlovu|Lixo acumulado|Entulho acumulado há uma semana perto do mercado|Em análise|2026-06-28|Média|Recolha de Lixo|
+3|Amélia Cossa|Iluminação avariada|Poste de luz apagado há dias no bairro Macúti|Aberta|2026-07-01|Média|Iluminação Pública|
+4|Bento Machava|Árvore caída|Árvore caída bloqueia parcialmente a ciclovia|Resolvida|2026-06-10|Alta|Espaços Verdes|
+5|Fátima Wache|Fuga de água|Fuga de água na rede pública em frente à escola|Em análise|2026-07-03|Média|Águas e Saneamento|
+6|Domingos Tembe|Barulho excessivo|Poluição sonora de um bar até altas horas|Aberta|2026-07-05|Média|Fiscalização Ambiental|
+7|Anónimo|Estacionamento ilegal|Carros estacionados em cima da passadeira, risco para peões|Aberta|2026-07-06|Alta|Polícia Municipal|
+8|Lúcia Nhampule|Animal abandonado|Cão abandonado a vaguear ferido perto do mercado|Aberta|2026-07-07|Média|Fiscalização Sanitária|

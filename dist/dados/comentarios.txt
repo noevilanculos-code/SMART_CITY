@@ -1,0 +1,2 @@
+1|RECLAMACAO|1|sistema|Equipa de Obras Públicas confirmou reparação do buraco.|2026-07-08 09:36:10
+2|RECLAMACAO|2|sistema|Aguarda disponibilidade da equipa de recolha.|2026-07-08 09:36:10

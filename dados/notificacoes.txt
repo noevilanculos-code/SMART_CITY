@@ -1,0 +1,4 @@
+1|Joana Munguambe|A sua reclamação REC-000001 foi marcada como Resolvida.|2026-07-08 09:36|false
+2|TODOS|Corte de água programado no dia 12/07 entre as 08h-14h em Munhava.|2026-07-07 10:00|false
+3|TODOS|Recolha de lixo do bairro Manga adiada para sábado devido às chuvas.|2026-07-06 16:30|false
+4|TODOS|Feira Municipal de Emprego dia 20/07 na Praça do Município.|2026-07-05 09:00|false

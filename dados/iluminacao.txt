@@ -1,0 +1,5 @@
+1|Rua da Munhava, poste 12|Avariado|2026-07-01|false
+2|Av. Poder Popular, poste 45|Funcional|2026-06-20|true
+3|Rua do Macúti, poste 8|Avariado|2026-07-03|false
+4|Praça do Município|Funcional|2026-05-10|true
+5|Rua da Esturro, poste 21|Avariado|2026-06-28|false

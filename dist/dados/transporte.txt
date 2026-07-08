@@ -1,0 +1,5 @@
+1|Munhava - Baixa|Alberto Come|AF-55-MC|05:30|45
+2|Chipangara - Baixa|Suzana Marrengula|AF-66-MC|05:45|45
+3|Macúti - Manga|Osvaldo Wamba|AG-10-MC|06:00|35
+4|Esturro - Ponta Gêa|Isabel Chirindza|AG-20-MC|06:15|35
+5|Circular Centro|Paulo Mondlane|AG-30-MC|06:30|50

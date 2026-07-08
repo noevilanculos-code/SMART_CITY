@@ -1,0 +1,14 @@
+1|sistema|REGISTO_CIDADAO|2026-07-08 12:03:16|Novo cidadão registado: noe|127.0.0.1||
+2|noe|LOGOUT_CIDADAO|2026-07-08 12:09:20|Fim de sessão de noe|127.0.0.1||
+3|admin|LOGIN|2026-07-08 12:09:33|Início de sessão de admin|127.0.0.1||
+4|admin|LOGOUT|2026-07-08 12:13:10|Fim de sessão de admin|127.0.0.1||
+5|noe|LOGIN_CIDADAO|2026-07-08 12:13:24|Início de sessão do cidadão noe|127.0.0.1||
+6|noe|LOGOUT_CIDADAO|2026-07-08 12:25:15|Fim de sessão de noe|127.0.0.1||
+7|admin|LOGIN|2026-07-08 18:45:23|Início de sessão de admin|192.168.10.171||
+8|noe|LOGIN_CIDADAO|2026-07-08 20:06:27|Início de sessão do cidadão noe|192.168.10.72||
+9|noe|REQUERIMENTO_CIDADAO|2026-07-08 20:08:33|Noe Samuel Vilanculos submeteu Declaração de residência|192.168.10.72||
+10|noe|REQUERIMENTO_CIDADAO|2026-07-08 20:08:42|Noe Samuel Vilanculos submeteu Declaração de residência|192.168.10.72||
+11|noe|LOGOUT_CIDADAO|2026-07-08 20:13:26|Fim de sessão de noe|192.168.10.72||
+12|admin|LOGIN|2026-07-08 20:14:41|Início de sessão de admin|192.168.10.171||
+13|admin|LOGOUT|2026-07-08 20:16:21|Fim de sessão de admin|192.168.10.171||
+14|noe|LOGIN_CIDADAO|2026-07-08 20:21:36|Início de sessão do cidadão noe|192.168.10.72||

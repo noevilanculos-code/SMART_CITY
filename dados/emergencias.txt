@@ -1,0 +1,4 @@
+1|Inundação|Bairro da Manga|Ruas alagadas após chuva forte|Alto|Em atendimento|2026-07-06 14:20
+2|Acidente|Cruzamento da Munhava|Colisão entre dois veículos ligeiros|Médio|Resolvida|2026-07-02 08:15
+3|Incêndio|Mercado do Chipangara|Princípio de incêndio numa banca|Crítico|Resolvida|2026-06-25 19:40
+4|Saúde|Bairro Esturro|Idoso a precisar de assistência médica urgente|Alto|Reportada|2026-07-08 09:05

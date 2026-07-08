@@ -1,0 +1,9 @@
+SmartCity - Sistema Inteligente de Gestao Municipal
+
+Para executar:
+1. De duplo clique em SmartCity.bat
+2. Se o Windows perguntar, escolha Permitir/Executar
+
+Observacao:
+- A pasta dados fica junto do executavel e guarda os registos.
+- Requer Java 25 LTS ou superior instalado.

@@ -1,0 +1,11 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.debug.settings.onBuildFailureProceed": false,
+  "java.project.outputPath": "target/vscode-classes",
+  "java.project.referencedLibraries": [
+    "${env:USERPROFILE}/.m2/repository/org/openjfx/javafx-base/21.0.2/javafx-base-21.0.2-win.jar",
+    "${env:USERPROFILE}/.m2/repository/org/openjfx/javafx-controls/21.0.2/javafx-controls-21.0.2-win.jar",
+    "${env:USERPROFILE}/.m2/repository/org/openjfx/javafx-fxml/21.0.2/javafx-fxml-21.0.2-win.jar",
+    "${env:USERPROFILE}/.m2/repository/org/openjfx/javafx-graphics/21.0.2/javafx-graphics-21.0.2-win.jar"
+  ]
+}
